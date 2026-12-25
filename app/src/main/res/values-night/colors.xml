@@ -9,4 +9,6 @@
     <color name="lane_line">#80FFFFFF</color>
     <color name="button">#FFC2185B</color>
     <color name="car">#FFFFEB3B</color>
+    <color name="overlay">#CC000000</color>
+    <color name="hint">#B3FFFFFF</color>
 </resources>

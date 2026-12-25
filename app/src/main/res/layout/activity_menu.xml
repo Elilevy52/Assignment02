@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/grass"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".MenuActivity">
+
+    <!-- The system bars set the padding of the root, so the content has its own -->
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_width="@dimen/menu_image_size"
+            android:layout_height="@dimen/menu_image_size"
+            app:srcCompat="@drawable/car" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/screen_padding"
+            android:text="@string/app_name"
+            android:textColor="@color/white"
+            android:textSize="@dimen/menu_title_text_size"
+            android:textStyle="bold" />
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/menu_ET_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/screen_padding"
+            android:backgroundTint="@color/white"
+            android:gravity="center"
+            android:hint="@string/enter_name"
+            android:inputType="textPersonName|textCapWords"
+            android:maxLength="14"
+            android:textColor="@color/white"
+            android:textColorHint="@color/hint" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/menu_BTN_slow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/default_margin"
+            android:backgroundTint="@color/button"
+            android:text="@string/mode_buttons_slow"
+            android:textColor="@color/white"
+            android:textSize="@dimen/button_text_size" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/menu_BTN_fast"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/default_margin"
+            android:backgroundTint="@color/button"
+            android:text="@string/mode_buttons_fast"
+            android:textColor="@color/white"
+            android:textSize="@dimen/button_text_size" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/menu_BTN_sensors"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/screen_padding"
+            android:backgroundTint="@color/button"
+            android:text="@string/mode_sensors"
+            android:textColor="@color/white"
+            android:textSize="@dimen/button_text_size" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/menu_BTN_high_scores"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/road"
+            android:text="@string/high_scores"
+            android:textColor="@color/white"
+            android:textSize="@dimen/button_text_size" />
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</androidx.appcompat.widget.LinearLayoutCompat>

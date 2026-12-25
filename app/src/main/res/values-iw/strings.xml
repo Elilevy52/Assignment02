@@ -1,8 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Assignment01</string>
+    <string name="app_name">מרוץ מכשולים</string>
     <string name="move_left">זוז שמאלה</string>
     <string name="move_right">זוז ימינה</string>
     <string name="crash">💥 התנגשות!</string>
-    <string name="game_over">😭 המשחק נגמר! מתחילים מחדש…</string>
+    <string name="game_over">😭 המשחק נגמר! ניקוד: %1$d</string>
+    <string name="saving_score">שומר שיא…</string>
+    <string name="distance">%1$d מ׳</string>
+    <string name="speed_slow">איטי</string>
+    <string name="speed_normal">רגיל</string>
+    <string name="speed_fast">מהיר</string>
+
+    <!-- Menu -->
+    <string name="enter_name">השם שלך</string>
+    <string name="default_player_name">שחקן</string>
+    <string name="mode_buttons_slow">לחצנים – איטי</string>
+    <string name="mode_buttons_fast">לחצנים – מהיר</string>
+    <string name="mode_sensors">חיישנים – הטיית הטלפון</string>
+    <string name="high_scores">טבלת שיאים</string>
+
+    <!-- High scores -->
+    <string name="column_rank">#</string>
+    <string name="column_name">שם</string>
+    <string name="column_score">ניקוד</string>
+    <string name="no_scores">עדיין אין שיאים</string>
+    <string name="no_location">לשיא הזה אין מיקום</string>
 </resources>

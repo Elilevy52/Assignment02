@@ -1,7 +1,27 @@
 <resources>
-    <string name="app_name">Assignment01</string>
+    <string name="app_name">Obstacle Race</string>
     <string name="move_left">Move left</string>
     <string name="move_right">Move right</string>
     <string name="crash">💥 Crash!</string>
-    <string name="game_over">😭 Game Over! Starting again…</string>
+    <string name="game_over">😭 Game Over! Score: %1$d</string>
+    <string name="saving_score">Saving score…</string>
+    <string name="distance">%1$d m</string>
+    <string name="speed_slow">Slow</string>
+    <string name="speed_normal">Normal</string>
+    <string name="speed_fast">Fast</string>
+
+    <!-- Menu -->
+    <string name="enter_name">Your name</string>
+    <string name="default_player_name">Player</string>
+    <string name="mode_buttons_slow">Buttons – slow</string>
+    <string name="mode_buttons_fast">Buttons – fast</string>
+    <string name="mode_sensors">Sensors – tilt the phone</string>
+    <string name="high_scores">High scores</string>
+
+    <!-- High scores -->
+    <string name="column_rank">#</string>
+    <string name="column_name">Name</string>
+    <string name="column_score">Score</string>
+    <string name="no_scores">No high scores yet</string>
+    <string name="no_location">This score has no location</string>
 </resources>

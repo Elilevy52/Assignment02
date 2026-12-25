@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.ScoreListFragment">
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/scoreList_LBL_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="@dimen/default_margin"
+        android:text="@string/high_scores"
+        android:textColor="@color/white"
+        android:textSize="@dimen/title_text_size"
+        android:textStyle="bold" />
+
+    <!-- Table header, same columns as item_score -->
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/scoreList_LAY_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/scoreList_LBL_title"
+        android:background="@color/road"
+        android:orientation="horizontal"
+        android:padding="@dimen/default_margin">
+
+        <com.google.android.material.textview.MaterialTextView
+            android:layout_width="@dimen/rank_width"
+            android:layout_height="wrap_content"
+            android:text="@string/column_rank"
+            android:textColor="@color/white" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="3"
+            android:text="@string/column_name"
+            android:textColor="@color/white" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:text="@string/column_score"
+            android:textColor="@color/white" />
+
+        <!-- Keeps the place of the location icon -->
+        <View
+            android:layout_width="@dimen/location_icon_size"
+            android:layout_height="0dp" />
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/scoreList_RV_scores"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/scoreList_LAY_header"
+        tools:listitem="@layout/item_score" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/scoreList_LBL_empty"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:text="@string/no_scores"
+        android:textColor="@color/white"
+        android:textSize="@dimen/button_text_size"
+        android:visibility="gone" />
+
+</RelativeLayout>
