@@ -2,6 +2,10 @@
 
 An obstacle-race game for Android (Kotlin, XML Views). HW2 continues the three-lane game of HW1.
 
+## Video
+
+[Gameplay video](Assignment02_video.mp4) - recorded on the Android emulator, the tilt is simulated.
+
 ## Gameplay
 
 - Five-lane, longer road (9 rows + the car row)
