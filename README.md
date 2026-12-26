@@ -4,7 +4,9 @@ An obstacle-race game for Android (Kotlin, XML Views). HW2 continues the three-l
 
 ## Video
 
-[Gameplay video](Assignment02_video.mp4) - recorded on the Android emulator, the tilt is simulated.
+[Watch the gameplay video](https://drive.google.com/file/d/1fmrx81fI3uLK0Pqs7znFrQVkWvMyBrZi/view?usp=sharing) - recorded on the Android emulator, the tilt is simulated.
+
+The same video is also in the repository: [Assignment02_video.mp4](Assignment02_video.mp4)
 
 ## Screenshots
 
