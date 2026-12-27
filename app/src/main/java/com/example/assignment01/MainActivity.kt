@@ -272,78 +272,15 @@ class MainActivity : AppCompatActivity() {
             findViewById(R.id.main_IMG_heart1),
             findViewById(R.id.main_IMG_heart2)
         )
-        main_IMG_cells = arrayOf(
-            arrayOf(
-                findViewById(R.id.main_IMG_cell00),
-                findViewById(R.id.main_IMG_cell01),
-                findViewById(R.id.main_IMG_cell02),
-                findViewById(R.id.main_IMG_cell03),
-                findViewById(R.id.main_IMG_cell04)
-            ),
-            arrayOf(
-                findViewById(R.id.main_IMG_cell10),
-                findViewById(R.id.main_IMG_cell11),
-                findViewById(R.id.main_IMG_cell12),
-                findViewById(R.id.main_IMG_cell13),
-                findViewById(R.id.main_IMG_cell14)
-            ),
-            arrayOf(
-                findViewById(R.id.main_IMG_cell20),
-                findViewById(R.id.main_IMG_cell21),
-                findViewById(R.id.main_IMG_cell22),
-                findViewById(R.id.main_IMG_cell23),
-                findViewById(R.id.main_IMG_cell24)
-            ),
-            arrayOf(
-                findViewById(R.id.main_IMG_cell30),
-                findViewById(R.id.main_IMG_cell31),
-                findViewById(R.id.main_IMG_cell32),
-                findViewById(R.id.main_IMG_cell33),
-                findViewById(R.id.main_IMG_cell34)
-            ),
-            arrayOf(
-                findViewById(R.id.main_IMG_cell40),
-                findViewById(R.id.main_IMG_cell41),
-                findViewById(R.id.main_IMG_cell42),
-                findViewById(R.id.main_IMG_cell43),
-                findViewById(R.id.main_IMG_cell44)
-            ),
-            arrayOf(
-                findViewById(R.id.main_IMG_cell50),
-                findViewById(R.id.main_IMG_cell51),
-                findViewById(R.id.main_IMG_cell52),
-                findViewById(R.id.main_IMG_cell53),
-                findViewById(R.id.main_IMG_cell54)
-            ),
-            arrayOf(
-                findViewById(R.id.main_IMG_cell60),
-                findViewById(R.id.main_IMG_cell61),
-                findViewById(R.id.main_IMG_cell62),
-                findViewById(R.id.main_IMG_cell63),
-                findViewById(R.id.main_IMG_cell64)
-            ),
-            arrayOf(
-                findViewById(R.id.main_IMG_cell70),
-                findViewById(R.id.main_IMG_cell71),
-                findViewById(R.id.main_IMG_cell72),
-                findViewById(R.id.main_IMG_cell73),
-                findViewById(R.id.main_IMG_cell74)
-            ),
-            arrayOf(
-                findViewById(R.id.main_IMG_cell80),
-                findViewById(R.id.main_IMG_cell81),
-                findViewById(R.id.main_IMG_cell82),
-                findViewById(R.id.main_IMG_cell83),
-                findViewById(R.id.main_IMG_cell84)
-            )
-        )
-        main_IMG_cars = arrayOf(
-            findViewById(R.id.main_IMG_car0),
-            findViewById(R.id.main_IMG_car1),
-            findViewById(R.id.main_IMG_car2),
-            findViewById(R.id.main_IMG_car3),
-            findViewById(R.id.main_IMG_car4)
-        )
+        // the ids in the layout are main_IMG_cell<row><lane> and main_IMG_car<lane>:
+        main_IMG_cells = Array(Constants.GameLogic.ROWS) { row ->
+            Array(Constants.GameLogic.LANES) { lane ->
+                findImageByName("main_IMG_cell$row$lane")
+            }
+        }
+        main_IMG_cars = Array(Constants.GameLogic.LANES) { lane ->
+            findImageByName("main_IMG_car$lane")
+        }
         main_LBL_distance = findViewById(R.id.main_LBL_distance)
         main_LBL_coins = findViewById(R.id.main_LBL_coins)
         main_LBL_speed = findViewById(R.id.main_LBL_speed)
@@ -351,5 +288,11 @@ class MainActivity : AppCompatActivity() {
         main_LAY_controls = findViewById(R.id.main_LAY_controls)
         main_FAB_left = findViewById(R.id.main_FAB_left)
         main_FAB_right = findViewById(R.id.main_FAB_right)
+    }
+
+    // finds an image by the name of its id, so the name can be built in a loop:
+    private fun findImageByName(name: String): AppCompatImageView {
+        val id = resources.getIdentifier(name, "id", packageName)
+        return findViewById(id)
     }
 }
